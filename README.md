@@ -1,85 +1,88 @@
-<<<<<<< HEAD
-# Prajkta Rajesh Humane — Personal Portfolio
+# ✨ Prajkta's Personal Portfolio
 
-A modern, dark-themed, responsive personal portfolio built with **React**, **Vite**, **Framer Motion**, **Lucide React**, and custom CSS.
+\<h2 align="center">👩‍💻 Hi, I'm Prajkta Rajesh Humane!\</h2>
 
-## Features
+\<p align="center">   \<b>Computer Science Engineering Student | Aspiring Software Developer\</b> \</p>
 
-- **Dark Purple / Blue Gradient Aesthetic** with glassmorphic cards, subtle grid texture, and animated aurora orbs.
-- **Interactive Canvas Particle Background** with subtle mouse constellation effects (respects `prefers-reduced-motion`).
-- **Smooth Page Loader & Scroll Progress Bar** powered by Framer Motion.
-- **Responsive Sticky Navbar** with active section tracking, animated pill indicator, and mobile drawer menu.
-- **Animated Hero Section** with masked text-reveal typography, rotating role subtitle, glowing CTA buttons, and a 3D tilt-interactive `developer.js` code card.
-- **About Me Section** with personal introduction, Bento highlight grid, and 4-phase learning timeline.
-- **Filterable Skills Section** (`All`, `Languages`, `Frontend`) featuring spotlight hover cards and scroll-triggered progress bars for **C, C++, HTML, CSS, JavaScript, and React**.
-- **Interactive Projects Showcase** featuring:
-  - **Calculator Application** with a live working mini-calculator preview.
-  - **Weather Application** with an interactive multi-city UI preview.
-  - **Project Details Modal** with features, learnings, tech stack, and GitHub links.
-- **Contact Section** with click-to-copy email, social links, client-side validated contact form, success state, and email app handoff.
-- **Footer** with quick links, social links, copyright notice, and smooth Back to Top button.
+\<p align="center">   Welcome to my personal portfolio repository! 🚀   \<br/>   This portfolio showcases my skills, projects, and journey in the world of technology. \</p>
 
-## Folder Structure
+---
 
-```text
-portfolio/
-├── public/
-│   └── favicon.svg
-├── src/
-│   ├── components/
-│   │   ├── About.jsx
-│   │   ├── AnimatedBackground.jsx
-│   │   ├── Contact.jsx
-│   │   ├── Footer.jsx
-│   │   ├── Hero.jsx
-│   │   ├── Navbar.jsx
-│   │   ├── PageLoader.jsx
-│   │   ├── ProjectModal.jsx
-│   │   ├── ProjectPreview.jsx
-│   │   ├── Projects.jsx
-│   │   ├── ScrollProgress.jsx
-│   │   └── Skills.jsx
-│   ├── data/
-│   │   └── portfolioData.js
-│   ├── styles/
-│   │   ├── components.css
-│   │   └── global.css
-│   ├── App.jsx
-│   └── main.jsx
-├── .gitignore
-├── index.html
-├── package.json
-└── vite.config.js
-```
+## 🌟 About Me
 
-## Run Locally in VS Code
+- 🎓 Currently pursuing **B.Tech in Computer Science Engineering (3rd Year)**.
+- 💻 Interested in Web Development and Software Development.
+- 🌱 Currently learning React and improving my programming skills.
+- 🎯 Goal: To become a skilled Software Developer.
+- ✨ Love creating simple, creative, and user-friendly projects.
 
-1. Open the `portfolio` folder in **VS Code** (`File -> Open Folder...`).
-2. Open the integrated terminal (`Ctrl + \`` on Windows/Linux or `Cmd + \`` on macOS).
-3. Install dependencies:
-   ```bash
-   npm install
-   ```
-4. Start the development server:
-   ```bash
-   npm run dev
-   ```
-5. Open the URL shown in the terminal (default: `http://localhost:5173`).
+---
 
-## Build for Production
+## 🛠️ Tech Stack
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>
+&#x20; \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>
+\</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project         | Description                     |
+| --------------- | ------------------------------- |
+| 🧮 Calculator   | A simple calculator application |
+| 🌦️ Weather App | A weather application project   |
+| 💼 Portfolio    | My personal portfolio website   |
+
+---
+
+## ⚡ Features
+
+- 🎨 Attractive and modern UI
+- 📱 Responsive design
+- ✨ Smooth animations
+- 👩‍💻 About Me section
+- 🛠️ Skills showcase
+- 🚀 Projects section
+- 📩 Contact section
+
+---
+
+## 💻 Run Locally
 
 ```bash
-npm run build
-npm run preview
+# Clone the repository
+git clone https://github.com/prajkta373-web/Portfolio.git
+
+# Go to project folder
+cd Portfolio
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
 ```
 
-## Customize Your Details
+---
 
-Update all personal links and content from one single file: **`src/data/portfolioData.js`**:
-- Replace `email` with your real email address.
-- Replace `socials.github`, `socials.linkedin`, and `socials.twitter` with your profile URLs.
-- Replace each project's `githubUrl` with your actual repository URLs.
-- To connect the contact form to a real email service, integrate [Formspree](https://formspree.io/) or [EmailJS](https://www.emailjs.com/) inside `handleSubmit` in `src/components/Contact.jsx`.
-=======
-# Portfolio
->>>>>>> f1b079d54b24fe4d1207c50e3fdf969b535ba845
+## 📬 Connect With Me
+
+\<p>
+&#x20; \<a href="[https://github.com/prajkta373-web](https://github.com/prajkta373-web)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
+
+---
+
+\<h3 align="center">✨ "Learning, Building & Growing Every Day!" ✨\</h3>
+
+\<p align="center">
+&#x20; Thank you for visiting my portfolio! 💜
+\</p>
