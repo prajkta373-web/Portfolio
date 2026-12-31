@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Prajkta Rajesh Humane — Personal Portfolio
 
 A modern, dark-themed, responsive personal portfolio built with **React**, **Vite**, **Framer Motion**, **Lucide React**, and custom CSS.
@@ -79,3 +80,6 @@ Update all personal links and content from one single file: **`src/data/portfoli
 - Replace `socials.github`, `socials.linkedin`, and `socials.twitter` with your profile URLs.
 - Replace each project's `githubUrl` with your actual repository URLs.
 - To connect the contact form to a real email service, integrate [Formspree](https://formspree.io/) or [EmailJS](https://www.emailjs.com/) inside `handleSubmit` in `src/components/Contact.jsx`.
+=======
+# Portfolio
+>>>>>>> f1b079d54b24fe4d1207c50e3fdf969b535ba845
